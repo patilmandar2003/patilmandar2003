@@ -31,6 +31,12 @@
 
 ---
 
+## Research & Publications
+
+- 📄 **Deep Learning Based Automated Question Generation for Examination System**, Atharva Patil, **Mandar Patil**, Chinmay Bhosale, Vedant Koppal, Uma Gurav; *[IEEE/ 2024 4th International Conference on Artificial Intelligence and Signal Processing (AISP)](https://ieeexplore.ieee.org/xpl/conhome/10870579/proceeding)*, _2024_ · [Paper](https://ieeexplore.ieee.org/document/10870863)
+- ©️ **Change Point Detection Method for Memristor I-V Data**, copyright filed Feb 2025 (Reg. No. XXXX), Shivaji University · with Dr. Tukaram Dongale
+  
+---
 ## Tech stack
 
 **Languages**
