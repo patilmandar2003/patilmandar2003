@@ -1,16 +1,69 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Mandar 👋</h1>
+<h3 align="center">Master of Computing (Machine Learning) student at ANU · Aspiring Data Scientist / ML Engineer</h3>
 
-<!--
-**patilmandar2003/patilmandar2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/mandar-patil-16a1a5226//"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:patilmandar2003@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <!-- <a href="YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a> -->
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🎓 Master of Computing, specialising in **Machine Learning** at the **Australian National University**, Canberra
+- 🧠 Bachelor's degree in **Artificial Intelligence & Machine Learning**
+- 🔬 Research internship in **change point detection** for memristor I-V data (Shivaji University); the method was filed for copyright
+- 💼 Treasurer, **ANU Data Science Society** · Academic Team, **AIMSoc**
+- 🌱 Currently learning: software design patterns, data structures & algorithms (daily LeetCode)
+- 🎯 Looking for: **Graduate Data Science / ML / Software Engineering roles in Australia** (2028 intake)
+
+---
+
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Change Point Detection**](https://github.com/YOUR-USERNAME/REPO) | Anomaly / change point detection on memristor I-V data, with a windowed, parameter-adjustable approach | Python, NumPy, SciPy |
+| [**Credit Risk Prediction**](https://github.com/YOUR-USERNAME/REPO) *(in progress)* | Predicts loan default on the *Give Me Some Credit* dataset, from a logistic regression baseline up to XGBoost, with an interactive demo | Python, SQLite, scikit-learn, XGBoost, Streamlit |
+| [**Design Patterns Practice**](https://github.com/YOUR-USERNAME/REPO) | Clean implementations of classic software design patterns, one at a time | Java |
+| [**PROJECT NAME**](https://github.com/YOUR-USERNAME/REPO) | One line on what it does and the result | Tech used |
+
+---
+
+## Tech stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" alt="Languages"/>
+</p>
+
+**ML & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,sqlite,postgres" alt="ML and data"/>
+</p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" alt="Tools"/>
+</p>
+
+---
+
+## Certifications
+
+- 🏅 **TensorFlow Developer Professional Certificate**, DeepLearning.AI (incl. *Sequences, Time Series & Prediction*)
+- 🏅 **Generative Adversarial Networks (GANs) Specialization**, DeepLearning.AI
+
+---
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&theme=default" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&theme=default" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center"><i>Open to collaborating on ML and data projects. Feel free to reach out!</i></p>
