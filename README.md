@@ -13,10 +13,10 @@
 
 - 🎓 Master of Computing, specialising in **Machine Learning** at the **Australian National University**, Canberra
 - 🧠 Bachelor's degree in **Artificial Intelligence & Machine Learning**
-- 🔬 Research internship in **change point detection** for memristor I-V data (Shivaji University); the method was filed for copyright
-- 💼 Treasurer, **ANU Data Science Society** · Academic Team, **AIMSoc**
-- 🌱 Currently learning: software design patterns, data structures & algorithms (daily LeetCode)
-- 🎯 Looking for: **Graduate Data Science / ML / Software Engineering roles in Australia** (2028 intake)
+- 🔬 Research internship in **change point detection** for memristor I-V data (Shivaji University)
+- 💼 Treasurer, **ANU Data Science Society** 
+<!--- - 🌱 Currently learning: software design patterns, data structures & algorithms (daily LeetCode) --->
+- 🎯 Looking for: **Graduate Data Science / ML / Software Engineering roles** (2028 intake)
 
 ---
 
