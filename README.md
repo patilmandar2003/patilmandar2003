@@ -57,7 +57,7 @@
 
 **Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,intellij,linux,docker" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,linux" alt="Tools"/>
 </p>
 
 ---
