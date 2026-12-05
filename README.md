@@ -41,17 +41,17 @@
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,java,c" alt="Languages"/>
 </p>
 
 **ML & Data**
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,sqlite,postgres" alt="ML and data"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,sqlite,mysql" alt="ML and data"/>
 </p>
 
 **Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,intellij,linux,docker" alt="Tools"/>
 </p>
 
 ---
