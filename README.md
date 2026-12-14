@@ -76,6 +76,12 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patilmandar2003&layout=compact&hide_border=true&theme=default" alt="Top languages"/>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patilmandar2003/patilmandar2003/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/patilmandar2003/patilmandar2003/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/patilmandar2003/patilmandar2003/output/pacman-contribution-graph.svg" />
+</picture>
+
 ---
 
 <p align="center"><i>Open to collaborating on ML and data projects. Feel free to reach out!</i></p>
