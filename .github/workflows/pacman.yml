@@ -17,7 +17,7 @@ jobs:
       - name: Generate contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: ${{ github.patilmandar2003 }}
+          github_user_name: patilmandar2003
           games: 'pacman'
 
       - name: Push SVGs to output branch
